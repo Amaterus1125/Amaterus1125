@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Cloud" />
+<img src="banner-pink.svg" width="100%" alt="Cloud" />
 
 </div>
 
@@ -64,24 +64,24 @@ I like building things from the ground up: Linux systems, package managers and g
 
 ### Languages
 
-![Rust](https://img.shields.io/badge/Rust-4c1d95?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C++-4c1d95?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Odin](https://img.shields.io/badge/Odin-4c1d95?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-4c1d95?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-8a2a55?style=for-the-badge&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-8a2a55?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Odin](https://img.shields.io/badge/Odin-8a2a55?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-8a2a55?style=for-the-badge&logo=python&logoColor=white)
 
 ### Systems and graphics
 
-![Linux](https://img.shields.io/badge/Linux-6d28d9?style=for-the-badge&logo=linux&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-6d28d9?style=for-the-badge&logo=vulkan&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-6d28d9?style=for-the-badge&logo=opengl&logoColor=white)
-![QEMU](https://img.shields.io/badge/QEMU-6d28d9?style=for-the-badge&logo=qemu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-b83d72?style=for-the-badge&logo=linux&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-b83d72?style=for-the-badge&logo=vulkan&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-b83d72?style=for-the-badge&logo=opengl&logoColor=white)
+![QEMU](https://img.shields.io/badge/QEMU-b83d72?style=for-the-badge&logo=qemu&logoColor=white)
 
 ### Web and tools
 
-![React](https://img.shields.io/badge/React-7c3aed?style=for-the-badge&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-7c3aed?style=for-the-badge&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7c3aed?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-7c3aed?style=for-the-badge&logo=githubactions&logoColor=white)
+![React](https://img.shields.io/badge/React-e0659a?style=for-the-badge&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-e0659a?style=for-the-badge&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-e0659a?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-e0659a?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
@@ -89,17 +89,17 @@ I like building things from the ground up: Linux systems, package managers and g
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAmaterus1125&query=%24.public_repos&label=public%20repos&color=7c3aed&style=for-the-badge&labelColor=1e1b2e" />
-<img src="https://img.shields.io/github/followers/Amaterus1125?label=followers&color=7c3aed&style=for-the-badge&labelColor=1e1b2e" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAmaterus1125&query=%24.public_repos&label=public%20repos&color=e0659a&style=for-the-badge&labelColor=2a1721" />
+<img src="https://img.shields.io/github/followers/Amaterus1125?label=followers&color=e0659a&style=for-the-badge&labelColor=2a1721" />
 
 <br><br>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amaterus1125&show_icons=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amaterus1125&layout=compact&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&hide_border=true&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amaterus1125&show_icons=true&bg_color=0d1117&title_color=f7a8c4&icon_color=e0659a&text_color=c9d1d9&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amaterus1125&layout=compact&bg_color=0d1117&title_color=f7a8c4&text_color=c9d1d9&hide_border=true&langs_count=8" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=Amaterus1125&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=a78bfa&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Amaterus1125&background=0d1117&ring=e0659a&fire=f7a8c4&currStreakLabel=f7a8c4&sideLabels=f7a8c4&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" />
 
 </div>
 
@@ -109,7 +109,7 @@ I like building things from the ground up: Linux systems, package managers and g
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/7c3aed/Amaterus1125" width="100%" alt="Contribution calendar" />
+<img src="https://ghchart.rshah.org/e0659a/Amaterus1125" width="100%" alt="Contribution calendar" />
 
 </div>
 
@@ -133,8 +133,8 @@ I like building things from the ground up: Linux systems, package managers and g
 
 ### *"The best way to predict the future is to build it."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Amaterus1125&label=Profile%20Views&color=7c3aed&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=Amaterus1125&label=Profile%20Views&color=e0659a&style=flat)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,100:7c3aed&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a1530,100:e0659a&height=100&section=footer" width="100%" />
 
 </div>
