@@ -95,7 +95,7 @@ I like building things from the ground up: Linux systems, package managers and g
 <br><br>
 
 <img src="https://img.shields.io/github/stars/Amaterus1125?style=for-the-badge&label=total%20stars&color=e0659a&labelColor=2a1721" />
-<img src="https://img.shields.io/github/last-commit/Amaterus1125/Misery?style=for-the-badge&label=misery%20last%20commit&color=e0659a&labelColor=2a1721" />
+<!--LAST--><img src="https://img.shields.io/badge/last_commit-updating-e0659a?style=for-the-badge&labelColor=2a1721" alt="Last commit" /><!--/LAST-->
 
 <br><br>
 
