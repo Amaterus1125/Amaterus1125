@@ -94,8 +94,8 @@ I like building things from the ground up: Linux systems, package managers and g
 
 <br><br>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amaterus1125&show_icons=true&bg_color=0d1117&title_color=f7a8c4&icon_color=e0659a&text_color=c9d1d9&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amaterus1125&layout=compact&bg_color=0d1117&title_color=f7a8c4&text_color=c9d1d9&hide_border=true&langs_count=8" />
+<img src="https://img.shields.io/github/stars/Amaterus1125?style=for-the-badge&label=total%20stars&color=e0659a&labelColor=2a1721" />
+<img src="https://img.shields.io/github/last-commit/Amaterus1125/Misery?style=for-the-badge&label=misery%20last%20commit&color=e0659a&labelColor=2a1721" />
 
 <br><br>
 
