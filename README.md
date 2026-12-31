@@ -95,7 +95,7 @@ I like building things from the ground up: Linux systems, package managers and g
 <br><br>
 
 <img src="https://img.shields.io/github/stars/Amaterus1125?style=for-the-badge&label=total%20stars&color=e0659a&labelColor=2a1721" />
-<!--LAST--><img src="https://img.shields.io/badge/last_commit-updating-e0659a?style=for-the-badge&labelColor=2a1721" alt="Last commit" /><!--/LAST-->
+<!--LAST--><a href="https://github.com/Amaterus1125/Chiral-CrossDistro-Package-Manager"><img src="https://img.shields.io/badge/last_commit-Chiral--CrossDistro--Package--Manager_%C2%B7_27_Dec_2026-e0659a?style=for-the-badge&labelColor=2a1721" alt="Last commit: Chiral-CrossDistro-Package-Manager" /></a><!--/LAST-->
 
 <br><br>
 
