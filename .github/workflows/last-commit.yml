@@ -1,0 +1,39 @@
+name: Update last commit badge
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find latest project and rewrite badge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "users/$GITHUB_REPOSITORY_OWNER/repos?sort=pushed&per_page=20&type=owner" > /tmp/repos.json
+          python3 - <<'PY'
+          import json, os, re, datetime
+          from urllib.parse import quote
+          me = os.environ["GITHUB_REPOSITORY_OWNER"]
+          repo = next(r for r in json.load(open("/tmp/repos.json"))
+                      if r["name"].lower() != me.lower() and not r["fork"])
+          day = datetime.datetime.strptime(repo["pushed_at"][:10], "%Y-%m-%d").strftime("%d %b %Y")
+          enc = lambda t: quote(t.replace("-", "--").replace("_", "__").replace(" ", "_"))
+          badge = (f'<!--LAST--><a href="{repo["html_url"]}"><img src="https://img.shields.io/badge/'
+                   f'last_commit-{enc(repo["name"] + " · " + day)}-e0659a?style=for-the-badge&labelColor=2a1721" '
+                   f'alt="Last commit: {repo["name"]}" /></a><!--/LAST-->')
+          text = open("README.md", encoding="utf-8").read()
+          text = re.sub(r"<!--LAST-->.*?<!--/LAST-->", lambda m: badge, text, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(text)
+          PY
+      - name: Save if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update last commit badge"
+          git push
